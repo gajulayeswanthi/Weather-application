@@ -9,7 +9,7 @@ package com.integration.app;
 	
 	public class WeatherApplication {
 	    public static void main(String[] args) {
-
+	    	// new change added at top
 	        try {
 	          
 	            Scanner scanner = new Scanner(System.in);  
@@ -59,7 +59,7 @@ package com.integration.app;
 	        } catch (Exception e) {
 	            System.out.println("Error: " + e.getMessage());
 	        }
-
+	     // new feature added
 	    }
 	  
 }
